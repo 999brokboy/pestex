@@ -1,0 +1,17 @@
+.popular {
+    background-color: #F7F9FC;
+    max-width: 1690px;
+    padding: 92px 0;
+    border-radius: 40px;
+    margin: 0 auto;
+}
+.popular__title {
+    font-size: 40px;
+    font-weight: 300;
+    margin-bottom: 32px;
+}
+.popular__cards{
+    display: flex;
+    justify-content: space-between;
+    gap: 12px;
+}

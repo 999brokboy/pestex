@@ -1,0 +1,103 @@
+html {
+    height: 100%;
+}
+body {
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    margin: 0;
+    color: #101426;
+    background-color: #fdfdfd;
+    font-family: Inter, sans-serif;
+    height: 100%;
+}
+a {
+    color: inherit;
+    text-decoration: none;
+}
+a:hover {
+    text-decoration: underline;
+}
+button {
+  all: unset;
+  cursor: pointer;
+}
+ul, ul li {
+	list-style: none;
+    margin: 0;
+    padding: 0;
+}
+input {
+  all: unset;
+}
+.button {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    color: white;
+    padding: 17px 24px;
+    border-radius: 48px;
+    background: linear-gradient(225deg, #40C6FF 0%, #4086F1 50.52%, #8458FF 100%);
+    border-radius: 48px;
+    box-shadow: 0px 6px 19px 0px #FFFFFF73 inset;
+}
+.button:hover {
+    background: linear-gradient(225deg, #8458FF 0%, #4086F1 50.52%, #40C6FF 100%);
+}
+.product-btn {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 7px;
+    border-radius: 48px;
+    box-shadow: 0px 6px 19px 0px #FFFFFF73 inset;
+    padding: 17px 24px;
+    background-color: #ecf0ff;
+    color: #3965FF;
+    transition: all 0.2s ease-in-out;
+    transition-property: background-color;
+    font-size: 18px;
+}
+.product-btn:hover {
+    background-color: #b0bce7;
+}
+.product-btn.product-btn_active {
+    cursor: initial;
+}
+.product-btn__count {
+    display: none;
+    justify-content: space-between;
+    gap: 16px;
+}
+.product-btn.product-btn_active .product-btn__count{
+    display: flex;
+}
+.product-btn.product-btn_active .product-btn__text {
+    display: none;
+}
+.product-btn__plus,.product-btn__minus {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 20px;
+    height: 20px;
+    cursor: pointer;
+}
+.input {
+    background-color: #F1F4F9;
+    border: 1px solid #E4E9F2;
+    border-radius: 32px;
+    padding: 16px 20px;
+}
+.input_color_dark {
+    background-color: #373E54;
+    border-color: #373E54;
+}
+.input::placeholder {
+    color: #959FB2;
+}
+.container {
+    width: 1170px;
+    margin: 0 auto;
+}

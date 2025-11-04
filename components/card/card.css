@@ -1,0 +1,22 @@
+.card {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-direction: column;
+    width: 210px;
+    height: 308px;
+    background-color: #FFFFFF;
+    border-radius: 16px;
+    gap: 15px;
+    border: 1px solid #F1F4F9;
+
+}
+.card__text {
+    text-align: center;
+}
+.card__price {
+    font-weight: 500;
+}
+.card__btn {
+    color: #3965FF;
+}
